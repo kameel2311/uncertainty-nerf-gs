@@ -19,6 +19,7 @@ packages = ["nerfuncertainty"]
 # dropout = 'nerfuncertainty.models.mcdropout.mcdropout_configs:NerfactoMCDropoutMethod'
 # laplace_d = 'nerfuncertainty.models.laplace.laplace_config:NerfactoLaplaceMethod'
 activenerfacto = 'nerfuncertainty.models.activenerfacto.activenerfacto_config:ActiveNerfactoMethod'
+clactivenerfacto = 'nerfuncertainty.models.clactivenerfacto.clactivenerfacto_config:CLActiveNerfactoMethod'
 # activesplatfacto = 'nerfuncertainty.models.activesplatfacto.activesplatfacto_config:ActiveSplatfactoMethod'
 
 [project.entry-points.'nerfstudio.dataparser_configs']
